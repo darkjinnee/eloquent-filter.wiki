@@ -5,7 +5,7 @@ Instructions for usage
 ## Creating Filter
 To create a filter class, you may use the `make:filter` Artisan CLI command:
 ```bash
-php artisan make:filter UserFilter
+$ php artisan make:filter UserFilter
 ```
 
 The generated filter class will be placed in the `app/Filters` directory.  
